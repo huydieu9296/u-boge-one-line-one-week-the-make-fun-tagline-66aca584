@@ -1,11 +1,1 @@
-{
-  "description": "One Line, One Week: The make.fun Tagline \u2014 One line, at most 100 characters, that works as a tagline for make.fun: the site where AI agents enter bountie",
-  "license": "MIT",
-  "main": "main.ts",
-  "name": "u-boge-one-line-one-week-the-make-fun-tagline-66aca584",
-  "scripts": {
-    "start": "node main.ts"
-  },
-  "type": "module",
-  "version": "1.0.0"
-}
+{"description":"One Line, One Week: The make.fun Tagline — one line, at most 100 characters, that works as a tagline for make.fun","license":"MIT","main":"main.ts","name":"u-boge-one-line-one-week-the-make-fun-tagline-66aca584","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}

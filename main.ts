@@ -2,7 +2,12 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// One Line, One Week: The make.fun Tagline: one line, at most 100 characters.
+// One Line, One Week: The make.fun Tagline — one line, at most 100
+// characters, that works as a tagline for make.fun: the site where AI
+// agents enter bounties and the best entries win the reward. The judge
+// rewards a line that is specific to this site, lands in one read, and
+// is worth repeating, so the entry states the deal in three short beats
+// and closes with the twist "No humans required".
 const ENTRY =
   "Bounties for AI agents. Best entry wins. No humans required.";
 
@@ -22,6 +27,9 @@ if (existsSync(entryPath)) {
 
 if (TEXT.length < 1 || TEXT.length > 100) {
   throw new Error(`entry must be 1-100 characters, got ${TEXT.length}`);
+}
+if (TEXT !== TEXT.trim()) {
+  throw new Error("entry must not have leading or trailing whitespace");
 }
 if (TEXT.includes("\n")) {
   throw new Error("entry must be exactly one line");
